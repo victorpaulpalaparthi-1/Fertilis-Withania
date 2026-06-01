@@ -1,0 +1,10 @@
+{
+  "name": "Fertilis Withania",
+  "description": "Best IVF & Fertility Clinic in Vijayawada – Premium Level-II ART treatments led by Dr. V. Navya. State-of-the-art cleanroom lab, laser-assisted hatching, and high success rates.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
